@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/7
+seq: 7
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_007-1a, image: WYG0402/WYG0402-0058c.png}
+body:
+  text: 補歷代史表卷七鄞縣萬斯同撰三國魏國將相大臣年表補歷代史表卷七
+  hash: sha256:282634669b8afad8c07a4536bf4a45247a9d17a3d161226f28fab0f65b03d51b
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷七
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_007.txt
+hash: sha256:73cc8afa0390ba01f1f0cc0e7821c93a07b13d7cb768f43a6d67d41d0ed3d69d

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/2
+seq: 2
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_002-1a, image: WYG0402/WYG0402-0017a.png}
+body:
+  text: 補歷代史表卷二鄞縣萬斯同撰東漢雲臺功臣侯表靈帝時又有張讓夏惲郭勝孫璋畢嵐栗嵩段圭高望張恭韓悝宋典十一人皆常侍封侯其國名不可考補歷代史表卷二
+  hash: sha256:03ee95d24c16c804068490ce6e2d37f4b6b4a2102953ca18779179da4ed02edd
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷二
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_002.txt
+hash: sha256:7af454cc20402f2db888684e36535866e51a617da8a01f99c610733e3d277523

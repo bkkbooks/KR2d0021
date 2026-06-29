@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/39
+seq: 39
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_039-1a, image: WYG0402/WYG0402-0263c.png}
+body:
+  text: 補歴代史表卷四十一鄞縣萬斯同撰西魏西魏將相大臣年表補歴代史表卷四十一
+  hash: sha256:21b7d607befe7a7ae31aee5d1de294aa13c294a544705a275f22d0bbcd10fe52
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四十一
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_039.txt
+hash: sha256:4ebd02b5fd0de8aee0e786cf877634d91ba562635eb283956438b2661f199b3d

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/30
+seq: 30
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_030-1a, image: WYG0402/WYG0402-0200a.png}
+body:
+  text: 補歷代史表卷三十二鄞縣萬斯同撰齊齊將相大臣年表補歷代史表卷三十二
+  hash: sha256:9f9a964e3cf1c081199ea1a233c55bc6c0bb46bfbe433b6a99371008ce54ba83
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十二
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_030.txt
+hash: sha256:1ffbdc5d29b52c4bfe9c9e751ac80f53772271e393301ae10ae8d7f1d79d7c02

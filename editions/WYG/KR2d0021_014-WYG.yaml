@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/14
+seq: 14
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_014-1a, image: WYG0402/WYG0402-0118a.png}
+body:
+  text: 補歴代史表卷十六鄞縣萬斯同撰晉晉方鎮年表司州司𨽻校尉所部見前表補歴代史表卷十六
+  hash: sha256:5150e4ce43e3fa80cb8d95344a84b78dec3b06fd089e82cc42f07ac79cf49937
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十六
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_014.txt
+hash: sha256:3d0784f396e055791534aabbd465ba4ba396ad1f771160a76bfe8e156abe1b72

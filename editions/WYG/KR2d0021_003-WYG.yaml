@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/3
+seq: 3
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_003-1a, image: WYG0402/WYG0402-0024a.png}
+body:
+  text: 補歴代史表卷三鄞縣萬斯同撰東漢將相大臣年表補歴代史表卷三
+  hash: sha256:11001fedb09c27e9aa7b8a0f8e269f0ee540bf90ce0b1a997c69f2b7e9fcccff
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_003.txt
+hash: sha256:570dc4657dc0d91393a9cc124ff0d545a00125201557c293196924f18fc4ff33

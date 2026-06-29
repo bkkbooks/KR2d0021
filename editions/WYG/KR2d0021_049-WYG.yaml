@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/49
+seq: 49
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_049-1a, image: WYG0402/WYG0402-0304c.png}
+body:
+  text: 補歴代史表卷五十一鄞縣萬斯同撰五代五代諸國世表行密以唐昭宗天復二年封吳王迄溥遜位共三十九年昇以晉天福二年簒位迄煜亡國共三十九年建以唐昭宗天復三年封蜀王迄衍亡國共二十三年知祥以後唐同光二年入蜀迄昶亡國共四十一年隠以唐昭宗天祐二年據廣州迄鋹亡國共六十七年鏐以唐乾寧二年建節迄俶亡國共八十四年潮以唐景福元年據閩迄延政亡國共五十五年殷以唐乾寧三年據湖南迄希蕚亡國共五十七年旻以周廣順元年稱帝迄繼元亡國共二十八年補歴代史表卷五十一
+  hash: sha256:daa282b04c3a18a8ff426618e1289111f87f3d9f9d70807ce08047adeb255734
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷五十一
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_049.txt
+hash: sha256:7b2bbcb77c44b3ee2f88471f485cc61531809d5e5006d2dff37607cfd91bd6e8

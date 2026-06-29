@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右一王以同姓有功封補歴代史表卷四十七
+  hash: sha256:5c90e34f08737a7d3da138b10a1f33c324e0484a36763779d7b2a576bbc22fc5
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_045-1a, image: WYG0402/WYG0402-0287c.png}
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四十七
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_045.txt
+hash: sha256:efe2ea0ef2cd6523d0ce69e853161dc64f4c6dcb0070ea62ee0fd84c613e18d6

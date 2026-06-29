@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/50
+seq: 50
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_050-1a, image: WYG0402/WYG0402-0306c.png}
+body:
+  text: 補歷代史表卷五十二鄞縣萬斯同撰五代五代諸國年表補歷代史表卷五十二
+  hash: sha256:1834284a163ef80810927a36e9ebaf20717265adf278c9ee119c3c85988b1cf6
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷五十二
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_050.txt
+hash: sha256:d23641240b989e76b930e4916da0766db6f7276450d8f9733663ccfd8368d454

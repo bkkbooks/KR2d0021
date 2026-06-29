@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/1
+seq: 1
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_001-1a, image: WYG0402/WYG0402-0011a.png}
+body:
+  text: 補歷代史表卷一鄞縣萬斯同撰東漢諸王世表右宗室七王外戚侯表補歷代史表卷一
+  hash: sha256:2dc76e852cd4953779e04273320a730527332429d9c1b7f5c923579dc4be20ec
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷一
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_001.txt
+hash: sha256:dcd05fd6aefcd74cb943e79f2c5430352d1f6f41ac9875d0a181eb744eb54642

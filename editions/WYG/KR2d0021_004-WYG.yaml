@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/4
+seq: 4
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_004-1a, image: WYG0402/WYG0402-0037c.png}
+body:
+  text: 補歴代史表卷四鄞縣萬斯同撰東漢九卿年表補歴代史表卷四
+  hash: sha256:da336f1ffd6844dfa7e143d6629ac7f020fcd95acf652fccb20a3102c7ce60e0
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_004.txt
+hash: sha256:a62b81b6f928faf2aedaecb92e6d8866303057dfcc5ee5414f8c9cd8f0ef2bb0

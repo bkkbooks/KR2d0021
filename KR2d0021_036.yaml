@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/36
+seq: 36
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_036-1a, image: WYG0402/WYG0402-0231a.png}
+body:
+  text: 補歷代史表卷三十八鄞縣萬斯同撰魏魏諸王世表右宗室諸王神元之後一章帝之後一桓帝之後一平文之後後三烈帝之後一昭成之後十三以祖宗世次為先右諸王道武帝子道武十子長即明元帝餘早卒未封右諸王明元帝子右諸王景穆帝子右諸王文成帝子右諸王獻文帝子右諸王孝文帝子宣武帝一子即明帝明帝無子自是國統屢易魏遂分為二右諸王西魏文帝子文帝五子長廢帝欽第四末帝廓補歷代史表卷三十八
+  hash: sha256:2f15a37b76c292e6a82fe5f6d598c65563544099c0c4e10f1789068669469b20
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十八
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_036.txt
+hash: sha256:c5e5638d78671f470d981145604087a5e487d4df32acea59bfd91b6ecb2383d3

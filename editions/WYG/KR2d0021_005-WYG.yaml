@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/5
+seq: 5
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_005-1a, image: WYG0402/WYG0402-0050a.png}
+body:
+  text: 補歴代史表卷五鄞縣萬斯同撰三國漢季方鎮年表補歴代史表卷五
+  hash: sha256:f0dd29e2a1c1411264c74c014d30dbeca11238b566dc1daa9112d02274175f1c
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷五
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_005.txt
+hash: sha256:d7023a3363eb85827ba647b63bab5bbe1d0880b66b1d099a744b5539ed8aa4fd

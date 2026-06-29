@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/10
+seq: 10
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_010-1a, image: WYG0402/WYG0402-0076a.png}
+body:
+  text: 補歷代史表卷十二鄞縣萬斯同撰晉晉諸王世表帝二子長哀帝丕次廢帝奕七康帝一子穆帝聃世穆帝哀帝廢帝並無子簡文帝子長道生為㑹稽子早卒第三孝武帝曜餘俞生朱生天流並早夭故止二王孝武帝二子長安帝德宗次恭帝德文補歷代史表卷十二
+  hash: sha256:38e282236b8fb272ac7dfab85a847bbca5496dfc6a2f558837769c13aebdf984
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十二
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_010.txt
+hash: sha256:c02baf6401c83e20cc8f47e0e859e67d627c8383e85339576c4b95d4bd88e017

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/11
+seq: 11
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_011-1a, image: WYG0402/WYG0402-0082a.png}
+body:
+  text: 補歷代史表卷十三鄞縣萬斯同撰晉晉功臣世表國名世次補歷代史表卷十三
+  hash: sha256:d798b2dfdbdf024631d6893554ea2a605dc547922b981ebdfb3349795241c8b7
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十三
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_011.txt
+hash: sha256:26df768f8e2aa5a69f52e7e2e1ecd91217fbfa8e66ef1724eae84f9baa391111

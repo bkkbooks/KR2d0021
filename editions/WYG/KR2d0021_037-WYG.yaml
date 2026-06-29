@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/37
+seq: 37
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_037-1a, image: WYG0402/WYG0402-0239c.png}
+body:
+  text: 補歴代史表卷三十九鄞縣萬斯同撰魏魏異姓諸王世表魏外戚諸王世表補歴代史表卷三十九
+  hash: sha256:8e3a4a4dd886e8f076887e199db069f82af9171f737ac6bcf627eaeb4389cbb4
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十九
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_037.txt
+hash: sha256:b80698f2b7a2dbc0f0c2c815789dbc08798f139131336fed77e13ce06deee3e6

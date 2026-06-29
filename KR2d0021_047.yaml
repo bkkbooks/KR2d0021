@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/47
+seq: 47
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_047-1a, image: WYG0402/WYG0402-0292c.png}
+body:
+  text: 補歷代史表卷四十九鄞縣萬斯同撰五代五代諸王世表右梁室諸王右唐室諸王右周室諸王補歷代史表卷四十九
+  hash: sha256:b477d7ac161acb8edc00b8e4264a94de001a20c317d9a51ac031952c7996fc89
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四十九
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_047.txt
+hash: sha256:ebce8bf1a79d3962962be9b7daa75213c427b378ad5c59f4076e5392c2c0efdd

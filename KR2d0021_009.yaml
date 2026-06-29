@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/9
+seq: 9
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_009-1a, image: WYG0402/WYG0402-0072a.png}
+body:
+  text: 補歷代史表卷十一鄞縣萬斯同撰三國魏諸王世表國名世次補歷代史表卷十一
+  hash: sha256:78d6973a4974b54193edad4e26e801d1590ad23b9840100ef50a267b14260449
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十一
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_009.txt
+hash: sha256:afca9916624053311ae81c8213fa9ee6bab9376d0cf39941a7d8ffbd2c5f2be1

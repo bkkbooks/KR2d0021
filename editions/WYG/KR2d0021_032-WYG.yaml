@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/32
+seq: 32
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_032-1a, image: WYG0402/WYG0402-0209a.png}
+body:
+  text: 補歴代史表卷三十四鄞縣萬斯同撰梁梁諸王世表右十三王並宗室右五王並武帝子武帝八子長昭明太子綂第二簡文帝綱第七孝元帝繹右五王並昭明太子子右十四王並簡文帝子簡文二十子長哀太子大器第十二瀏陽公大雅俱為侯景所害餘早卒未封補歴代史表卷三十四
+  hash: sha256:4429b391945ff8607a81cdae80e2377bcfd8115b620d0fd40e105cdc79efdb30
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十四
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_032.txt
+hash: sha256:9055476f45433332c4634845143619af8651a9538c4d56ae4b20a4a1cf8b4fa1

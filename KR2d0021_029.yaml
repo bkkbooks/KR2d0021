@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/29
+seq: 29
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_029-1a, image: WYG0402/WYG0402-0196c.png}
+body:
+  text: 補歷代史表卷三十一鄞縣萬斯同撰齊齊諸王世表右三王皆宗室右十三王皆高帝子高帝十九子長武帝賾衡陽王鈞出繼伯父道度餘四子早殤右十七王皆武帝子武帝二十三子長文惠太子長懋永陽王子珉出繼衡陽王道度餘四子早殤右二王皆文惠太子子文惠四子長廢帝鬱林王昭業次廢帝海陵王昭文右七王皆明帝子明帝十一子第二廢帝東昏侯寶卷第八和帝竇融餘二子早殤右二王先代後補歷代史表卷三十一
+  hash: sha256:0ba2167bf4e3d0ef5431c3e4331de453f56761e986f61fbfed80e52a27a46785
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十一
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_029.txt
+hash: sha256:734973bd1e6ad44e545716503a365f402217cfefca25eb7076f79063ccaf50a5

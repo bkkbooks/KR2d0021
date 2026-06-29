@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/6
+seq: 6
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_006-1a, image: WYG0402/WYG0402-0055a.png}
+body:
+  text: 補歷代史表卷六鄞縣萬斯同撰三國大事年表補歷代史表卷六
+  hash: sha256:0a01be099d709ad4077ff5c6b1af7b64b61c604c6c1a8f7c396346f6bb013d0d
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷六
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_006.txt
+hash: sha256:86cb06ada8208571bddd81eb4773310e21f63d03cfa3f5581a0f4d5ab54b9cd4

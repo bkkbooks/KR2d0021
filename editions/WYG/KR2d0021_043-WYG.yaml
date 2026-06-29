@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/43
+seq: 43
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_043-1a, image: WYG0402/WYG0402-0283a.png}
+body:
+  text: 補歴代史表卷四十五鄞縣萬斯同撰周後周諸王世表右一王閔帝子右二王宣帝子宣帝三子長静帝衍補歴代史表卷四十五
+  hash: sha256:66fe61e4c3d931c59094e9e8b2b0ab92b4df8b5489ace3add28fb28d11add960
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四十五
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_043.txt
+hash: sha256:280cfcab7cc603866677bf3f09a108a87586cd897af3da56b11462867c50d391

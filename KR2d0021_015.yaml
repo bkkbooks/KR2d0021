@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/15
+seq: 15
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_015-1a, image: WYG0402/WYG0402-0125c.png}
+body:
+  text: 補歷代史表卷十七鄞縣萬斯同撰晉東晉方鎮年表揚州刺史見前表州前晉都督刺史並置東晉大以都督兼刺史小州但置刺史補歷代史表卷十七
+  hash: sha256:d1a5ef1adcda77665eebe2870801bf17d52674fde929b147cb382cdb80b63fdd
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十七
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_015.txt
+hash: sha256:7363797ad6f109c6e057454cd8024985336868ca20b1c28bd5d06b8ae4e448a2

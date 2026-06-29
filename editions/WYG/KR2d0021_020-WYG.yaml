@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/20
+seq: 20
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_020-1a, image: WYG0402/WYG0402-0159a.png}
+body:
+  text: 補歴代史表卷二十二鄞縣萬斯同撰晉諸國偽趙將相大臣年表冉閔簒位改國號魏補歴代史表卷二十二
+  hash: sha256:993b463b051a49d2d4a4e5e49daced93e732bff94ee8f213f057d3b5db434975
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷二十二
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_020.txt
+hash: sha256:b06d5b0694cfce84611d08de892d16a8263707e328e0254d327abeabce63fc7e

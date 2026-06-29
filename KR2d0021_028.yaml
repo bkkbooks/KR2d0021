@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/28
+seq: 28
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_028-1a, image: WYG0402/WYG0402-0188c.png}
+body:
+  text: 補歷代史表卷三十鄞縣萬斯同撰宋宋方鎮年表揚州見前表補歷代史表卷三十
+  hash: sha256:0d7d8d5f9a1be1068ab0c9f98e05ab4eb33755974d3259542c6c328008a8c31e
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷三十
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_028.txt
+hash: sha256:4de243590d408abe4be57ae396ed60ede97f1820463f066a9606bfa6bfc6a619

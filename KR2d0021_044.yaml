@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/44
+seq: 44
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_044-1a, image: WYG0402/WYG0402-0285a.png}
+body:
+  text: 補歷代史表卷四十六鄞縣萬斯同撰周周公卿年表補歷代史表卷四十六
+  hash: sha256:3e41efb80fbbac11d8cd74ff9197a699697755d425a6ca6a979f75e06854a399
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷四十六
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_044.txt
+hash: sha256:033ada074f427b0cd5f4cd6f5d494f302cb4f78337a80c03de70a8ec7142d2c7

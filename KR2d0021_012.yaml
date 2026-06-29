@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/12
+seq: 12
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_012-1a, image: WYG0402/WYG0402-0096a.png}
+body:
+  text: 補歷代史表卷十四鄞縣萬斯同撰晉晉將相大臣年表補歷代史表卷十四
+  hash: sha256:e553d1239490d32e7641bc90f9b4f6e65f8bddd0c5afa42e18feb8addb48c547
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷十四
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_012.txt
+hash: sha256:412c88c9dc7d51975af8ce614698da931fc8ace1c0460d28471918d657e0dcb6

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/WYG/v1/juan/26
+seq: 26
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_026-1a, image: WYG0402/WYG0402-0177a.png}
+body:
+  text: 補歴代史表卷二十八鄞縣萬斯同撰宋宋諸王世表右二王武帝弟右五王武帝子武帝七子長廢帝義符第三文帝義隆右十五王文帝子文帝十九子長元兇劭第三孝武帝駿第十一明帝或第四紹出繼廬陵王義真右十五王孝武帝子孝武二十八子長廢帝子業七子未封卒三子未封為明帝所殺子綏子嗣出繼亦為明帝所殺孝武遂無後右五王明帝子明帝十二子長廢帝昱第三順帝準二十幼殤智井爕躋出繼附二王後補歴代史表卷二十八
+  hash: sha256:5e9bd51af81878b37a8fca1ff3de973eb9fd0a654e2011e6587cb087db5e6447
+metadata:
+  title: 補歷代史表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷二十八
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_026.txt
+hash: sha256:e7867e75dea9495404bf7020a3b7ae6916a87eb8bea3471f973fcb2f799da837

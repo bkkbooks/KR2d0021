@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0021/krp/v1/juan/24
+seq: 24
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_024-1a, image: WYG0402/WYG0402-0173c.png}
+body:
+  text: 補歷代史表卷二十六鄞縣萬斯同撰晉諸國僞後燕將相大臣年表補歷代史表卷二十六
+  hash: sha256:bc00fc7dacc7649c6af32df8b4ce6ca2b62b45aa099a9fb9277273ec59fb000e
+metadata:
+  title: 補歷代史表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:29:28.409741'
+  juan_title: 卷二十六
+  source:
+    repository: kanripo
+    path: KR2d0021/KR2d0021_024.txt
+hash: sha256:86a258bb10d410a115ab12cdfeaa73c6531f8589a2ac6a11c95b3c8a799b059e
