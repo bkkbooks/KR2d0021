@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_044-1a, image: WYG0402/WYG0402-0285a.png}
 body:
-  text: 補歷代史表卷四十六鄞縣萬斯同撰周周公卿年表補歷代史表卷四十六
-  hash: sha256:3e41efb80fbbac11d8cd74ff9197a699697755d425a6ca6a979f75e06854a399
+  text: 補歴代史表卷四十六鄞縣萬斯同撰周周公卿年表補歴代史表卷四十六
+  hash: sha256:a0a401ac3bd8a79b7a02c06d5df05173cb193b0b6ccc795e99b6297224197e65
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_044.txt
-hash: sha256:033ada074f427b0cd5f4cd6f5d494f302cb4f78337a80c03de70a8ec7142d2c7
+hash: sha256:52d1eb6370c0c1820013e4effd94ff8c60e6aebf5349127a3fafa444167bb9f2

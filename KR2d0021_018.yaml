@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_018-1a, image: WYG0402/WYG0402-0152c.png}
 body:
-  text: 補歷代史表卷二十鄞縣萬斯同撰晉諸國僞漢將相大臣年表劉曜僭位改國號趙補歷代史表卷二十
-  hash: sha256:32995d38206851554f6b842ea33c755891c6b4fc52535673c465004f7dc7ed6b
+  text: 補歴代史表卷二十鄞縣萬斯同撰晉諸國偽漢將相大臣年表劉曜僭位改國號趙補歴代史表卷二十
+  hash: sha256:8801cbba502632eb495ca9dec36e76802c0c281336fed8768a737b442fec1ca8
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_018.txt
-hash: sha256:02f0357f3218b8ba048e4ac7cc4806aa5f4c7e6345b17435d0fdbe23377f0d63
+hash: sha256:c2087201ac6fafc69baec19bb3a6c7a82506d84792c85019b6276da4b1bf2926

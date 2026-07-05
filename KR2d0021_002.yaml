@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_002-1a, image: WYG0402/WYG0402-0017a.png}
 body:
-  text: 補歷代史表卷二鄞縣萬斯同撰東漢雲臺功臣侯表靈帝時又有張讓夏惲郭勝孫璋畢嵐栗嵩段圭高望張恭韓悝宋典十一人皆常侍封侯其國名不可考補歷代史表卷二
-  hash: sha256:03ee95d24c16c804068490ce6e2d37f4b6b4a2102953ca18779179da4ed02edd
+  text: 補歴代史表卷二鄞縣萬斯同撰東漢雲臺功臣侯表靈帝時又有張讓夏惲郭勝孫璋畢嵐栗嵩段珪高望張恭韓悝宋典十一人皆常侍封侯其國名不可考補歴代史表卷二
+  hash: sha256:dcfef199e9f6b3ffc7fbe8e4bd31ce5bb820296c8e9605d62d1b89456f73a6e1
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_002.txt
-hash: sha256:7af454cc20402f2db888684e36535866e51a617da8a01f99c610733e3d277523
+hash: sha256:64d30f7bc55c770a4d1ccf952ffa06668c3dcb3bee2bcdb6c1e17720c5fe1beb

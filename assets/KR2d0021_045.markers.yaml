@@ -108,9 +108,8 @@ markers:
       ', id: KR2d0021_krp_045-bkkkrnewl23}
   - {type: line-break, offset: 9, content: '', id: KR2d0021_WYG_045-4b08}
   - {type: indent, offset: 9, content: 　, id: KR2d0021_krp_045-bkkind16}
-  - {type: substitution, offset: 10, original: 歴, replacement: 歷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4508}}
   - {type: 'kr:newline', offset: 18, content: '
 
       ', id: KR2d0021_krp_045-bkkkrnewl24}
   back: []
-hash: sha256:47f4107a1208a549de18b125e6e2fad289d90d91b8d8d5e37944367b57038a26
+hash: sha256:2be4842a541138c006418c85620ac0306bb58439abc7983fc741ae1c6bda7a7c

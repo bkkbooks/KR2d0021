@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_047-1a, image: WYG0402/WYG0402-0292c.png}
 body:
-  text: 補歷代史表卷四十九鄞縣萬斯同撰五代五代諸王世表右梁室諸王右唐室諸王右周室諸王補歷代史表卷四十九
-  hash: sha256:b477d7ac161acb8edc00b8e4264a94de001a20c317d9a51ac031952c7996fc89
+  text: 補歴代史表卷四十九鄞縣萬斯同撰五代五代諸王世表右梁室諸王右唐室諸王右周室諸王補歴代史表卷四十九
+  hash: sha256:f50a5aed4428ad95d5aadb513ca3d30371175766103f3f1c515cf8642358dd51
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_047.txt
-hash: sha256:ebce8bf1a79d3962962be9b7daa75213c427b378ad5c59f4076e5392c2c0efdd
+hash: sha256:07be0ab1a461ff389e2de21776aedafd663131b2c6fcf9f3744eecb2cfbca292

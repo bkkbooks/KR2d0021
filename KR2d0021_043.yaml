@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_043-1a, image: WYG0402/WYG0402-0283a.png}
 body:
-  text: 補歷代史表卷四十五鄞縣萬斯同撰周後周諸王世表右一王閔帝子右二王宣帝子宣帝三子長靜帝衍補歷代史表卷四十五
-  hash: sha256:ec08cbe58d2c1a7d46aea2f80cd32be22995fccc573cbc8af584a531ab9e2704
+  text: 補歴代史表卷四十五鄞縣萬斯同撰周後周諸王世表右一王閔帝子右二王宣帝子宣帝三子長静帝衍補歴代史表卷四十五
+  hash: sha256:66fe61e4c3d931c59094e9e8b2b0ab92b4df8b5489ace3add28fb28d11add960
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_043.txt
-hash: sha256:0c769dd3c8b696b0bdea9c8b4bcce340bc2e6e83c4995d8c6ccd87e2fafbc645
+hash: sha256:a7e236d2f9f8796893e900ba822b2aeca7b9938ebcd31cec93b418d981826ee7

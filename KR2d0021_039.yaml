@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_039-1a, image: WYG0402/WYG0402-0263c.png}
 body:
-  text: 補歷代史表卷四十一鄞縣萬斯同撰西魏西魏將相大臣年表補歷代史表卷四十一
-  hash: sha256:c6c02fb4e384e33b5e5ab4a22dcde58e6ba964aa3aba56eff31e357b99c07e27
+  text: 補歴代史表卷四十一鄞縣萬斯同撰西魏西魏將相大臣年表補歴代史表卷四十一
+  hash: sha256:21b7d607befe7a7ae31aee5d1de294aa13c294a544705a275f22d0bbcd10fe52
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_039.txt
-hash: sha256:73e68aa0b1fc49406443c465580daa8a92efa887add7d7a1c5e71ce5da775500
+hash: sha256:cb5de52ff3db0dd634fae4e600e36e1243c84ca7fadf95db63e6efa60550c0d1

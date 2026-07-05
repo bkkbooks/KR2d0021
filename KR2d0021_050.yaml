@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_050-1a, image: WYG0402/WYG0402-0306c.png}
 body:
-  text: 補歷代史表卷五十二鄞縣萬斯同撰五代五代諸國年表補歷代史表卷五十二
-  hash: sha256:1834284a163ef80810927a36e9ebaf20717265adf278c9ee119c3c85988b1cf6
+  text: 補歴代史表卷五十二鄞縣萬斯同撰五代五代諸國年表補歴代史表卷五十二
+  hash: sha256:212503dbd72889b4b4211dba125211bfcf8de0bd376010cb3304fb9dc63cd326
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_050.txt
-hash: sha256:d23641240b989e76b930e4916da0766db6f7276450d8f9733663ccfd8368d454
+hash: sha256:77d255ffa546004007d3270fdb875dfa324aeb1ccb4749f92673b451c555f9ea

@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_006-1a, image: WYG0402/WYG0402-0055a.png}
 body:
-  text: 補歷代史表卷六鄞縣萬斯同撰三國大事年表補歷代史表卷六
-  hash: sha256:0a01be099d709ad4077ff5c6b1af7b64b61c604c6c1a8f7c396346f6bb013d0d
+  text: 補歴代史表卷六鄞縣萬斯同撰三國大事年表補歴代史表卷六
+  hash: sha256:9c694d768aad61517591dd7e24bb0200aeeab8b3115866a78a61a30dd35b6e5c
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_006.txt
-hash: sha256:86cb06ada8208571bddd81eb4773310e21f63d03cfa3f5581a0f4d5ab54b9cd4
+hash: sha256:ec105222d7ba17097d336580e5b5f3d78cef64b2b4ce96476ca6dff2574ac6ee
