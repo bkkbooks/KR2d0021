@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右一王以同姓有功封補歴代史表卷四十七
-  hash: sha256:5c90e34f08737a7d3da138b10a1f33c324e0484a36763779d7b2a576bbc22fc5
+  text: 右一王以同姓有功封補歷代史表卷四十七
+  hash: sha256:d030cb978c2205736fd1297875d5dbc11b72b21c47d9c9f2c089061598886281
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_045-1a, image: WYG0402/WYG0402-0287c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_045.txt
-hash: sha256:e01a62028e2a32b8933c80f612951e5da385e2545856689a24e8b44cea8ac0a2
+hash: sha256:edfbf36092a4ccffda1d66f004883c55eaeba29b78879d2271d3015a05915831

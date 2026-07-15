@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_011-1a, image: WYG0402/WYG0402-0082a.png}
 body:
-  text: 補歴代史表卷十三鄞縣萬斯同撰晉晉功臣世表國名世次補歴代史表巻十三
-  hash: sha256:cbbb15254859fa29858301fd3c30cca696c5c792740a3e2f0ac1d195a56f49bf
+  text: 補歷代史表卷十三鄞縣萬斯同撰晉晉功臣世表國名世次補歷代史表卷十三
+  hash: sha256:d798b2dfdbdf024631d6893554ea2a605dc547922b981ebdfb3349795241c8b7
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_011.txt
-hash: sha256:3602adff13082a884c4d00330f68808db009047e8520e89ca6894e316c003e6d
+hash: sha256:26df768f8e2aa5a69f52e7e2e1ecd91217fbfa8e66ef1724eae84f9baa391111

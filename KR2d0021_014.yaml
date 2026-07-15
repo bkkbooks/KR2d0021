@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_014-1a, image: WYG0402/WYG0402-0118a.png}
 body:
-  text: 補歴代史表卷十六鄞縣萬斯同撰晉晉方鎮年表司州司𨽻校尉所部見前表補歴代史表卷十六
-  hash: sha256:5150e4ce43e3fa80cb8d95344a84b78dec3b06fd089e82cc42f07ac79cf49937
+  text: 補歷代史表卷十六鄞縣萬斯同撰晉晉方鎮年表司州司𨽻校尉所部見前表補歷代史表卷十六
+  hash: sha256:45e1ea75360f774672b6799f029c1b83f2a4bd6ce9d1d4128b2518ef38086fcc
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_014.txt
-hash: sha256:366b0c7584acb3bb9bcbca52f13d07bf6eac148ee882aff913deeb630c7c3759
+hash: sha256:bf44537bd464539e2c1819fbe7ef42a1a8fa7f2124f58f398601ff43d1fa4ace

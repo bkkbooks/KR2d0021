@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_004-1a, image: WYG0402/WYG0402-0037c.png}
 body:
-  text: 補歴代史表卷四鄞縣萬斯同撰東漢九卿年表補歴代史表卷四
-  hash: sha256:da336f1ffd6844dfa7e143d6629ac7f020fcd95acf652fccb20a3102c7ce60e0
+  text: 補歷代史表卷四鄞縣萬斯同撰東漢九卿年表補歷代史表卷四
+  hash: sha256:6d1ad25d02bbdfcb5a23ee6221e0506b929f4b5cf78571fa0cafbfcd37c2702e
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_004.txt
-hash: sha256:05f5953c6be36f4f4a457c34b5c0265b36089d27f84a79a43f8bd3bff679911c
+hash: sha256:289df0d49d1a4f7a0f5ce97f441dc14327dfcd06d4038ab43a6ff80fa3114d9a

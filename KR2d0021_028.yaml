@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_028-1a, image: WYG0402/WYG0402-0188c.png}
 body:
-  text: 補歴代史表卷三十鄞縣萬斯同撰宋宋方鎮年表揚州見前表補歴代史表卷三十
-  hash: sha256:e91b3d392882ec586437cd6d15ea24b6002f25d0fd770e164b0cf458fdb64537
+  text: 補歷代史表卷三十鄞縣萬斯同撰宋宋方鎮年表揚州見前表補歷代史表卷三十
+  hash: sha256:0d7d8d5f9a1be1068ab0c9f98e05ab4eb33755974d3259542c6c328008a8c31e
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_028.txt
-hash: sha256:5f841f74ad24f34679463756c9474bf96804b91c941e23a4f25bfa8bf7445422
+hash: sha256:4de243590d408abe4be57ae396ed60ede97f1820463f066a9606bfa6bfc6a619

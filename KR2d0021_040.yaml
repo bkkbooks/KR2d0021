@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_040-1a, image: WYG0402/WYG0402-0267a.png}
 body:
-  text: 補歴代史表卷四十二鄞縣萬斯同撰東魏東魏將相大臣年表補歴代史表卷四十二
-  hash: sha256:8b1374deddf692ebcb76413f1eb065584426fb560fbe6b5bf395d3ebbdde27b3
+  text: 補歷代史表卷四十二鄞縣萬斯同撰東魏東魏將相大臣年表補歷代史表卷四十二
+  hash: sha256:b92e55c93c9b3f6fb7636d2fffa927091ceba6aa77c498c729f63b8b17fdb514
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_040.txt
-hash: sha256:8e4eaf9f9638ceb088b35b5e2fd421c0312ecdfa7325f72b71eb105b6243afb6
+hash: sha256:0d3e1ccad3c6448a768a855de7a9f292addf5125421e08334e87e1f6d8fa7031

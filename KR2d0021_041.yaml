@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_041-1a, image: WYG0402/WYG0402-0269c.png}
 body:
-  text: 補歴代史表卷四十三鄞縣萬斯同撰北齊北齊諸王世表右十王皆宗室右十一王髙帝子髙帝十五子長文襄帝澄次文宣帝洋第六孝昭帝演第九武成帝湛右六王文襄帝子右四王文宣帝子文宣五子長廢帝殷右六王孝昭帝子北齊異姓諸王世表補歴代史表卷四十三
-  hash: sha256:b3d941068bdf4c100c35073faed680a0c4a849c745cdcd18ee98a99a4fd54c2f
+  text: 補歷代史表卷四十三鄞縣萬斯同撰北齊北齊諸王世表右十王皆宗室右十一王髙帝子髙帝十五子長文襄帝澄次文宣帝洋第六孝昭帝演第九武成帝湛右六王文襄帝子右四王文宣帝子文宣五子長廢帝殷右六王孝昭帝子北齊異姓諸王世表補歷代史表卷四十三
+  hash: sha256:2b3103a4c7a6ac15b6d8acb672c4734584107550cabf81a442b8f04e6bae0759
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_041.txt
-hash: sha256:7de4b1997d63a1acb2fadace10f58ff2ec105ebb9cf93577bff5813e8d921439
+hash: sha256:fe070994559be6432c6732f4f928006dd7d4b7f54ff544197ac69e976338e65a

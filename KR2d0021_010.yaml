@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_010-1a, image: WYG0402/WYG0402-0076a.png}
 body:
-  text: 補歴代史表卷十二鄞縣萬斯同撰晉晉諸王世表帝二子長哀帝丕次廢帝奕七康帝一子穆帝聃世穆帝哀帝廢帝並無子簡文帝子長道生為㑹稽子早卒第三孝武帝曜餘俞生朱生天流並早殀故止二王孝武帝二子長安帝德宗次恭帝德文補歴代史表卷十二
-  hash: sha256:b1460f5f50320810630adedd35ec5380f7484a7893405c338c95ffc4c70561f7
+  text: 補歷代史表卷十二鄞縣萬斯同撰晉晉諸王世表帝二子長哀帝丕次廢帝奕七康帝一子穆帝聃世穆帝哀帝廢帝並無子簡文帝子長道生為會稽子早卒第三孝武帝曜餘俞生朱生天流並早夭故止二王孝武帝二子長安帝德宗次恭帝德文補歷代史表卷十二
+  hash: sha256:108c55be0757ecd1c1d028d6304ba223d164b4d0a997f2ef5a0edb86b4ee4135
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_010.txt
-hash: sha256:d3be1f4b94e92c223eea69aa4f3fe95dded34f670bf139850fdb6b87a3ef1f8b
+hash: sha256:f1cae7b514d02eef384fd9e9ad1b100842b73d6b1085d5ae131fac4b67999339

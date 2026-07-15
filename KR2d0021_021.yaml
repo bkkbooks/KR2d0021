@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_021-1a, image: WYG0402/WYG0402-0162a.png}
 body:
-  text: 補歴代史表卷二十三鄞縣萬斯同撰晉諸國偽燕將相大臣年表補歴代史表卷二十三
-  hash: sha256:7dbc572bbad1d2aabc0e3e58395160b9a8c71e8f4dd2c3f42af120995b0f0ab7
+  text: 補歷代史表卷二十三鄞縣萬斯同撰晉諸國偽燕將相大臣年表補歷代史表卷二十三
+  hash: sha256:9720b5c2ea26c6cb25930614f1671c930bb91f62077562bd5aa88f3c45a16f19
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_021.txt
-hash: sha256:d52fe7a6e5acaa53ce4eb5ce0157aaeb34a343316aa54d25888fec44dc59ac2f
+hash: sha256:a1c69930afde6fa931e4d74cd446cd935f62c53d277b2991172597c8dae16d0d

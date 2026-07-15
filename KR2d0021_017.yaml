@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_017-1a, image: WYG0402/WYG0402-0143a.png}
 body:
-  text: 補歴代史表卷十九鄞縣萬斯同撰晉諸國僭位諸國年表補歴代史表卷十九
-  hash: sha256:a07e8b37b4cf464aed47bdb617ce96dc3542658f5aea2de48e8b9af59c504620
+  text: 補歷代史表卷十九鄞縣萬斯同撰晉諸國僭位諸國年表補歷代史表卷十九
+  hash: sha256:aaf652d1ecabca6fde6945f8f4b8b374a321bfd7c6f5bd2b4635909d1b799fec
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_017.txt
-hash: sha256:5ba5ad78f158b7581be6bace71e7d3fecabfcab43bbeb878f25e317e914e6f83
+hash: sha256:53e32e0c5d3da21c6ec9d8735251b187bb9b577b96c43fe2bc638f3276f21e60

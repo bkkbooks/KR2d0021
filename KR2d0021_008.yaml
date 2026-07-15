@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0021_WYG_008-1a, image: WYG0402/WYG0402-0066a.png}
 body:
-  text: 補歴代史表卷十鄞縣萬斯同撰三國吳將相大臣年表補歴代史表卷十
-  hash: sha256:a0480845c2582abf176345be00385e0313fd7103ecea22c01f551447fccc5882
+  text: 補歷代史表卷十鄞縣萬斯同撰三國吳將相大臣年表補歷代史表卷十
+  hash: sha256:46e56e33ab289029077b8b897637c4ef7859f56465ab3ff2ff75dac8105f878c
 metadata:
   title: 補歷代史表
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0021/KR2d0021_008.txt
-hash: sha256:da6ec7aff4ec6224b7295c90f86c98ed2d4ce83fe80476082a09eed6b73e7106
+hash: sha256:4745ac06714d1f994d29c2a86d08ab310539a53c15fb5f81d4a194842a5d81b6
